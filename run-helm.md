@@ -3,5 +3,5 @@ In this exercise, you will connect to AKS(kubernetes) and deploy the products an
 1. Login to azure using the url. https://portal.azure.com
 
 2. Search for the kubernetes you created using the name you created on search bar as below.
-    [![(search-kube.png)](/images/run-helm/search-kube.png)
+    [![(search-kube.png)](search-kube.png)
 
