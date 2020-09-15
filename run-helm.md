@@ -19,4 +19,5 @@ In this exercise, you will connect to AKS(kubernetes) and deploy the products an
 
     [![(kube-success-connect.png)](kube-success-connect.png)
 
-6. 
+6. Navigate to the folder in the powershell(D:\Handson\charts), that contains the helm chart we created.
+
