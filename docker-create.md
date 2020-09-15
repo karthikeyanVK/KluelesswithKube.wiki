@@ -32,7 +32,6 @@ Once the prerequisites is set, you will create the docker file that is needed fo
 
 14. Copy the code from the Gist [here](https://gist.github.com/karthikeyanVK/3d5973d2276042573a97965c92f56a13) to service.yaml file. 
 
-
 15. Navigate to orders folder and create a file called deployment.yaml, this files captures the container name and replica count of orders api.
 
 16. Copy the code from Gist [here](https://gist.github.com/karthikeyanVK/a76fa121a57a4e540332e18f7cff7da1) to deployment.yaml in the order folder.
