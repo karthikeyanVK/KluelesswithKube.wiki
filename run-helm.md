@@ -29,11 +29,10 @@ In this exercise, you will connect to AKS(kubernetes) and deploy the products an
     az aks get-credentials --resource-group <yourresourcegroupname> --name <Container Name> //as copied from the portal
 
     ```
+    
 10. You should see the below message which confirms the successful connection of AKS to your system. 
 
     [![(kube-success-connect.png)](kube-success-connect.png)
-
-
 
 11. Install the nginx chart to the kubectl, without this the nginx ingress will not function.
 
