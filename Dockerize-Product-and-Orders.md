@@ -12,7 +12,7 @@ Once the prerequisites is set, you will create the docker file that is needed fo
 
 4. Test http://localhost:8080/api/getproducts using postman as below and you should see the results
 
-    [![(productpostmantest.png)](productpostmantest.png)
+    ![(productpostmantest.png)](productpostmantest.png)
    
 5. Run the below docker command to build the orders api. Go to the  PetShop.API folder and run the below command.
 
@@ -59,9 +59,4 @@ docker push <your-docker-registry-name>/petshoporders
 docker push <your-docker-registry-name>/petshopproducts
 ```
 
-## Install Helm Extension
-
-Make sure you install the Helm extension in the visual studio.
-
-    [![(helm-extension.png)](helm-extension.png)
-
+NEXT STEPS: [Create Helm for AKS](Create-Helm-Charts-With-Docker)
