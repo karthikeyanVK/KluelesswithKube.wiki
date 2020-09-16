@@ -36,7 +36,7 @@ kubectl apply -f https://raw.githubusercontent.com/kubernetes/ingress-nginx/cont
 
 7. Run the below command. 
 
-    ```helm install petshop-stage . ```
+    ``` helm install petshop-stage . ```
 
 8. You should see below message, if your helm has successfully run.
 
