@@ -48,7 +48,7 @@ Once the prerequisites is set, you will create the docker file that is needed fo
 
 21. Save all the files. 
 
-## NEXT: Deploy Product and Orders Microservices in AKS(Deploy-Product-And-Orders-using-helm-In-k8.md)
+## NEXT: [Deploy Product and Orders Microservices in AKS](Deploy-Product-And-Orders-using-helm-In-k8)
 
 
 
