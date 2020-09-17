@@ -37,29 +37,29 @@ In this exercise, you will connect to AKS(kubernetes) and deploy the products an
 11. Install the nginx chart to the kubectl, without this the nginx ingress will not function.
 
     ``` 
+        kubectl apply -f https://raw.githubusercontent.com/kubernetes/ingress-nginx/controller-v0.34.1/deploy/static/provider/do/deploy.yaml
         helm repo add nginx-stable https://helm.nginx.com/stable
         helm repo update
         helm install nginx-install-kube nginx-stable/nginx-ingress
     ```
 
-helm repo add nginx-stable https://helm.nginx.com/stable
-helm install nginx-ing nginx-stable/nginx-ingress
 
-kubectl apply -f https://raw.githubusercontent.com/kubernetes/ingress-nginx/controller-v0.34.1/deploy/static/provider/do/deploy.yaml
 
-7. Run the below command. 
+12. Run the below command. 
 
     ``` helm install petshop-stage . ```
 
-8. You should see below message, if your helm has successfully run.
+13. You should see below message, if your helm has successfully run.
 
     [![(helmkubesuccess.png)](helmkubesuccess.png)
 
-9. Run the below command to check the pods being created successfully and in running state.
+14. Run the below command to check the pods being created successfully and in running state.
 
     ```kubectl get all --selector app=aspnet3core```
 
-10. Find the IP of the ingress controller to test the products and order.
+15. Find the IP of the ingress controller to test the products and order.
+    ```kubectl get ingress```
+          
 
 
 
