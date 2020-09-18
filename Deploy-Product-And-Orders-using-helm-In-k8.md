@@ -37,7 +37,7 @@ In this exercise, you will connect to AKS(kubernetes) and deploy the products an
 11. Install the nginx chart to the kubectl, without this the nginx ingress will not function.
 
     ``` 
-        kubectl apply -f https://raw.githubusercontent.com/kubernetes/ingress-nginx/controller-v0.34.1/deploy/static/provider/do/deploy.yaml
+        kubectl apply -f https://raw.githubusercontent.com/kubernetes/ingress-nginx/controller-v0.35.0/deploy/static/provider/cloud/deploy.yaml
         helm repo add nginx-stable https://helm.nginx.com/stable
         helm repo update
         helm install nginx-install-kube nginx-stable/nginx-ingress
