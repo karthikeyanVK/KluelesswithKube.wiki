@@ -59,4 +59,4 @@ docker push <your-docker-registry-name>/petshoporders
 docker push <your-docker-registry-name>/petshopproducts
 ```
 
-NEXT STEPS: [Create Helm for AKS](Create-Helm-Charts-With-Docker)
+## NEXT STEPS: [Create Helm for AKS](Create-Helm-Charts-With-Docker)

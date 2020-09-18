@@ -58,6 +58,7 @@ In this exercise, you will connect to AKS(kubernetes) and deploy the products an
     ```kubectl get all --selector app=aspnet3core```
 
 15. Find the IP of the ingress controller to test the products and order.
+    
     ```kubectl get ingress```
           
 
