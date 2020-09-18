@@ -14,7 +14,7 @@ Once the prerequisites is set, you will create the docker file that is needed fo
 
 6. Copy the code to Chart.yaml from the gist [here](https://gist.github.com/karthikeyanVK/ac1431cb683d0f30f33f597043a5cccb)
 
-7. Create a file called values.yaml, this file will be used to save the value of the variables that we will be using in the templates we create for product and order microservices.
+7. Create a file called values.yaml, this file will be used to save the value of the variables that we will be using in the templates we create for product and order microservices. Replace the karthik3030 with your docker registry name.
 
 8. Copy the code to values.yaml from the gist [here](https://gist.github.com/karthikeyanVK/d6d166c9b972e816a594673b85d46c7d)
 

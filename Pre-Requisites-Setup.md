@@ -1,6 +1,6 @@
 Please install the following before starting the workshop
 
-1. Install DOCKER. Open Powershell and Run the ``` docker run hello-world ``` command and you should see the below output.
+1. Install DOCKER. Open Powershell, make sure to linux containers and Run the ``` docker run hello-world ``` command and you should see the below output.
 
     [![N|Solid](Hello-docker.png)](Hello-docker.png)
 

@@ -41,11 +41,11 @@ In this exercise, you will connect to AKS(kubernetes) and deploy the products an
         helm repo add nginx-stable https://helm.nginx.com/stable
         helm repo update
         helm install nginx-install-kube nginx-stable/nginx-ingress
+
     ```
 
 
-
-12. Run the below command. 
+12. Run the below command in the charts folder. 
 
     ``` helm install petshop-stage . ```
 

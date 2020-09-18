@@ -2,7 +2,7 @@ Once the prerequisites is set, you will create the docker file that is needed fo
 
 1. Open the visual studio code (if not already opened) and navigate to the folder you cloned KluelessPetshop, in pre-requisites.
 
-2. Run the below docker command to build the products api. Go to the  PetShop.API folder and run the below command.
+2. Run the below docker command to build the products api and run the below command.
 
     ``` docker build -t petshopproducts -f  "PetShop.Products/DockerFile" . ```
 
