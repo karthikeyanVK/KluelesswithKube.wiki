@@ -60,7 +60,8 @@ In this exercise, you will connect to AKS(kubernetes) and deploy the products an
 15. Find the IP of the ingress controller to test the products and order.
     
     ```kubectl get ingress```
-          
+
+16. Use the postman(already opened to test docker instances) and change the localhost to the IP and check the orders and products api works fine.
 
 
 
