@@ -53,15 +53,11 @@ In this exercise, you will connect to AKS(kubernetes) and deploy the products an
 
     [![(helmkubesuccess.png)](helmkubesuccess.png)
 
-14. Run the below command to check the pods being created successfully and in running state.
-
-    ```kubectl get all --selector app=aspnet3core```
-
-15. Find the IP of the ingress controller to test the products and order.
+14. Find the IP of the ingress controller to test the products and order.
     
     ```kubectl get ingress```
 
-16. Use the postman(already opened to test docker instances) and change the localhost to the IP and check the orders and products api works fine.
+15. Use the postman(already opened to test docker instances) and change the localhost to the IP and check the orders and products api works fine.
 
 
 
